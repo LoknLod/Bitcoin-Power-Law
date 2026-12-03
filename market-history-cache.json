@@ -1,6 +1,6 @@
 {
   "schema_version": "market_history_cache.v0.1",
-  "generated_at": "2026-12-02T00:00:00Z",
+  "generated_at": "2026-12-03T00:00:00Z",
   "source": "coingecko_market_chart",
   "days": 365,
   "assets": {
@@ -14,12 +14,6 @@
     }
   },
   "ratio_series": [
-    {
-      "date": "2025-12-03",
-      "btc_usd": 91320.08,
-      "gold_usd": 4213.07,
-      "btc_gold_ratio": 21.6754
-    },
     {
       "date": "2025-12-04",
       "btc_usd": 93428.59,
@@ -2200,14 +2194,20 @@
     },
     {
       "date": "2026-12-02",
-      "btc_usd": 59777.83,
-      "gold_usd": 3625.11,
-      "btc_gold_ratio": 16.4899
+      "btc_usd": 59632.82,
+      "gold_usd": 3589.74,
+      "btc_gold_ratio": 16.612
+    },
+    {
+      "date": "2026-12-03",
+      "btc_usd": 54281.68,
+      "gold_usd": 3744.98,
+      "btc_gold_ratio": 14.4945
     }
   ],
   "errors": [],
   "metadata": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "row_count": 365,
     "preserved_existing": false,
     "error_count": 0
