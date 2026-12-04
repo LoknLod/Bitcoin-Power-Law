@@ -9,7 +9,7 @@
     "series_fetched": 12,
     "series_preserved": 0,
     "series_with_errors": 0,
-    "observation_count": 7803,
+    "observation_count": 7806,
     "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
   },
   "series": {
@@ -1280,8 +1280,8 @@
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD",
       "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 1496,
-      "latest_date": "2026-12-03",
+      "observation_count": 1497,
+      "latest_date": "2026-12-04",
       "observations": [
         {
           "date": "2020-12-04",
@@ -7266,6 +7266,10 @@
         {
           "date": "2026-12-03",
           "value": "0.94"
+        },
+        {
+          "date": "2026-12-04",
+          "value": "0.504"
         }
       ]
     },
@@ -10186,8 +10190,8 @@
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 1498,
-      "latest_date": "2026-12-02",
+      "observation_count": 1499,
+      "latest_date": "2026-12-03",
       "observations": [
         {
           "date": "2020-12-04",
@@ -16180,6 +16184,10 @@
         {
           "date": "2026-12-02",
           "value": "5.07"
+        },
+        {
+          "date": "2026-12-03",
+          "value": "5.08"
         }
       ]
     },
@@ -16188,8 +16196,8 @@
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
       "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 1498,
-      "latest_date": "2026-12-02",
+      "observation_count": 1499,
+      "latest_date": "2026-12-03",
       "observations": [
         {
           "date": "2020-12-04",
@@ -22182,6 +22190,10 @@
         {
           "date": "2026-12-02",
           "value": "2.91"
+        },
+        {
+          "date": "2026-12-03",
+          "value": "2.95"
         }
       ]
     },
@@ -28197,12 +28209,8 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "fetched_at": "2026-12-04T00:00:00Z",
       "observation_count": 786,
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "observations": [
-        {
-          "date": "2023-12-04",
-          "value": "3.8"
-        },
         {
           "date": "2023-12-05",
           "value": "3.8"
@@ -31341,6 +31349,10 @@
         },
         {
           "date": "2026-12-02",
+          "value": "3.48"
+        },
+        {
+          "date": "2026-12-03",
           "value": "3.48"
         }
       ]
