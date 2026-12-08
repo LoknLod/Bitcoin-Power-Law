@@ -1,6 +1,6 @@
 {
   "schema_version": "market_history_cache.v0.1",
-  "generated_at": "2026-12-04T00:00:00Z",
+  "generated_at": "2026-12-08T00:00:00Z",
   "source": "coingecko_market_chart",
   "days": 365,
   "assets": {
@@ -14,30 +14,6 @@
     }
   },
   "ratio_series": [
-    {
-      "date": "2025-12-05",
-      "btc_usd": 92119.19,
-      "gold_usd": 4214.24,
-      "btc_gold_ratio": 21.859
-    },
-    {
-      "date": "2025-12-06",
-      "btc_usd": 89264.23,
-      "gold_usd": 4210.3,
-      "btc_gold_ratio": 21.2014
-    },
-    {
-      "date": "2025-12-07",
-      "btc_usd": 89227.45,
-      "gold_usd": 4215.28,
-      "btc_gold_ratio": 21.1676
-    },
-    {
-      "date": "2025-12-08",
-      "btc_usd": 90398.45,
-      "gold_usd": 4214.06,
-      "btc_gold_ratio": 21.4516
-    },
     {
       "date": "2025-12-09",
       "btc_usd": 90626.04,
@@ -2200,14 +2176,38 @@
     },
     {
       "date": "2026-12-04",
-      "btc_usd": 48217.25,
-      "gold_usd": 3758.89,
-      "btc_gold_ratio": 12.8275
+      "btc_usd": 52885.58,
+      "gold_usd": 3713.26,
+      "btc_gold_ratio": 14.2424
+    },
+    {
+      "date": "2026-12-05",
+      "btc_usd": 45365.09,
+      "gold_usd": 3750.88,
+      "btc_gold_ratio": 12.0945
+    },
+    {
+      "date": "2026-12-06",
+      "btc_usd": 43042.39,
+      "gold_usd": 3750.72,
+      "btc_gold_ratio": 11.4758
+    },
+    {
+      "date": "2026-12-07",
+      "btc_usd": 46403.46,
+      "gold_usd": 3780.66,
+      "btc_gold_ratio": 12.2739
+    },
+    {
+      "date": "2026-12-08",
+      "btc_usd": 46913.02,
+      "gold_usd": 3756.56,
+      "btc_gold_ratio": 12.4883
     }
   ],
   "errors": [],
   "metadata": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "row_count": 365,
     "preserved_existing": false,
     "error_count": 0

@@ -1,15 +1,15 @@
 {
   "schema_version": "fred_cache.v0.1",
-  "generated": "2026-12-04T00:00:00Z",
-  "generated_at": "2026-12-04T00:00:00Z",
+  "generated": "2026-12-08T00:00:00Z",
+  "generated_at": "2026-12-08T00:00:00Z",
   "source": "fred_graph_csv",
   "metadata": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "series_requested": 12,
     "series_fetched": 12,
     "series_preserved": 0,
     "series_with_errors": 0,
-    "observation_count": 7806,
+    "observation_count": 7802,
     "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
   },
   "series": {
@@ -17,7 +17,7 @@
       "desc": "Fed Balance Sheet (Weekly, millions USD)",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
-      "fetched_at": "2026-12-04T00:00:00Z",
+      "fetched_at": "2026-12-08T00:00:00Z",
       "observation_count": 313,
       "latest_date": "2026-12-02",
       "observations": [
@@ -1279,18 +1279,10 @@
       "desc": "Overnight Reverse Repo (Daily, billions USD)",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD",
-      "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 1497,
-      "latest_date": "2026-12-04",
+      "fetched_at": "2026-12-08T00:00:00Z",
+      "observation_count": 1496,
+      "latest_date": "2026-12-07",
       "observations": [
-        {
-          "date": "2020-12-04",
-          "value": "0"
-        },
-        {
-          "date": "2020-12-07",
-          "value": "0.001"
-        },
         {
           "date": "2020-12-08",
           "value": "0.001"
@@ -7270,6 +7262,10 @@
         {
           "date": "2026-12-04",
           "value": "0.504"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "0.686"
         }
       ]
     },
@@ -7277,7 +7273,7 @@
       "desc": "Treasury General Account (Weekly, millions USD)",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN",
-      "fetched_at": "2026-12-04T00:00:00Z",
+      "fetched_at": "2026-12-08T00:00:00Z",
       "observation_count": 313,
       "latest_date": "2026-12-02",
       "observations": [
@@ -8539,14 +8535,10 @@
       "desc": "M2 Money Stock (Weekly, billions USD)",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WM2NS",
-      "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 309,
+      "fetched_at": "2026-12-08T00:00:00Z",
+      "observation_count": 308,
       "latest_date": "2026-11-02",
       "observations": [
-        {
-          "date": "2020-12-07",
-          "value": "19194.5"
-        },
         {
           "date": "2020-12-14",
           "value": "19243.700000000001"
@@ -9785,97 +9777,101 @@
       "desc": "U.S. total credit to non-financial sector, adjusted for breaks",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=QUSCAMUSDA",
-      "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 22,
-      "latest_date": "2026-01-01",
+      "fetched_at": "2026-12-08T00:00:00Z",
+      "observation_count": 23,
+      "latest_date": "2026-04-01",
       "observations": [
         {
           "date": "2020-10-01",
-          "value": "62709.821000000004"
+          "value": "62771.510999999999"
         },
         {
           "date": "2021-01-01",
-          "value": "62612.637999999999"
+          "value": "62647.529000000002"
         },
         {
           "date": "2021-04-01",
-          "value": "63891.406000000003"
+          "value": "63933.057999999997"
         },
         {
           "date": "2021-07-01",
-          "value": "64495.635000000002"
+          "value": "64556.288"
         },
         {
           "date": "2021-10-01",
-          "value": "66023.157000000007"
+          "value": "66172.671000000002"
         },
         {
           "date": "2022-01-01",
-          "value": "66231.403000000006"
+          "value": "66406.145000000004"
         },
         {
           "date": "2022-04-01",
-          "value": "65872.956999999995"
+          "value": "66134.797000000006"
         },
         {
           "date": "2022-07-01",
-          "value": "65709.485000000001"
+          "value": "66002.089000000007"
         },
         {
           "date": "2022-10-01",
-          "value": "66414.942999999999"
+          "value": "66815.820999999996"
         },
         {
           "date": "2023-01-01",
-          "value": "67593.638999999996"
+          "value": "67985.103000000003"
         },
         {
           "date": "2023-04-01",
-          "value": "67863.498000000007"
+          "value": "68258.114000000001"
         },
         {
           "date": "2023-07-01",
-          "value": "68340.896999999997"
+          "value": "68754.786999999997"
         },
         {
           "date": "2023-10-01",
-          "value": "70229.697"
+          "value": "70688.981"
         },
         {
           "date": "2024-01-01",
-          "value": "70802.203999999998"
+          "value": "71247.998999999996"
         },
         {
           "date": "2024-04-01",
-          "value": "71105.337"
+          "value": "71581.116999999998"
         },
         {
           "date": "2024-07-01",
-          "value": "73021.710000000006"
+          "value": "73540.099000000002"
         },
         {
           "date": "2024-10-01",
-          "value": "72883.413"
+          "value": "73679.103000000003"
         },
         {
           "date": "2025-01-01",
-          "value": "73877.104999999996"
+          "value": "74764.885999999999"
         },
         {
           "date": "2025-04-01",
-          "value": "74122.630999999994"
+          "value": "75105.524000000005"
         },
         {
           "date": "2025-07-01",
-          "value": "76001.058999999994"
+          "value": "76997.327999999994"
         },
         {
           "date": "2025-10-01",
-          "value": "77260.062000000005"
+          "value": "78318.731"
         },
         {
           "date": "2026-01-01",
-          "value": "78195.202000000005"
+          "value": "79314.747000000003"
+        },
+        {
+          "date": "2026-04-01",
+          "value": "79944.169999999998"
         }
       ]
     },
@@ -9883,97 +9879,101 @@
       "desc": "Total reporting countries total credit to non-financial sector, adjusted for breaks",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=Q5ACAMUSDA",
-      "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 22,
-      "latest_date": "2026-01-01",
+      "fetched_at": "2026-12-08T00:00:00Z",
+      "observation_count": 23,
+      "latest_date": "2026-04-01",
       "observations": [
         {
           "date": "2020-10-01",
-          "value": "222008.622999999992"
+          "value": "222188.350999999995"
         },
         {
           "date": "2021-01-01",
-          "value": "219712.964999999997"
+          "value": "219869.685999999987"
         },
         {
           "date": "2021-04-01",
-          "value": "225609.630000000005"
+          "value": "225763.350999999995"
         },
         {
           "date": "2021-07-01",
-          "value": "225578.048999999999"
+          "value": "225735.337"
         },
         {
           "date": "2021-10-01",
-          "value": "228323.565999999992"
+          "value": "228561.761999999988"
         },
         {
           "date": "2022-01-01",
-          "value": "228808.72099999999"
+          "value": "229057.651000000013"
         },
         {
           "date": "2022-04-01",
-          "value": "220475.097000000009"
+          "value": "220805.739000000001"
         },
         {
           "date": "2022-07-01",
-          "value": "212598.633999999991"
+          "value": "212973.328999999998"
         },
         {
           "date": "2022-10-01",
-          "value": "222644.146000000008"
+          "value": "223117.613000000012"
         },
         {
           "date": "2023-01-01",
-          "value": "227966.556000000011"
+          "value": "228441.040999999997"
         },
         {
           "date": "2023-04-01",
-          "value": "225720.481999999989"
+          "value": "226195.592999999993"
         },
         {
           "date": "2023-07-01",
-          "value": "224619.644"
+          "value": "225120.946999999986"
         },
         {
           "date": "2023-10-01",
-          "value": "234945.41399999999"
+          "value": "235485.60500000001"
         },
         {
           "date": "2024-01-01",
-          "value": "234054.515000000014"
+          "value": "234649.755000000005"
         },
         {
           "date": "2024-04-01",
-          "value": "234368.750999999989"
+          "value": "235006.035000000003"
         },
         {
           "date": "2024-07-01",
-          "value": "245976.676000000007"
+          "value": "246670.790000000008"
         },
         {
           "date": "2024-10-01",
-          "value": "236996.660999999993"
+          "value": "237947.290999999997"
         },
         {
           "date": "2025-01-01",
-          "value": "244802.282000000007"
+          "value": "245839.08600000001"
         },
         {
           "date": "2025-04-01",
-          "value": "255024.872000000003"
+          "value": "256150.204999999987"
         },
         {
           "date": "2025-07-01",
-          "value": "258520.113000000012"
+          "value": "259622.516999999993"
         },
         {
           "date": "2025-10-01",
-          "value": "262669.387999999977"
+          "value": "263855.183000000019"
         },
         {
           "date": "2026-01-01",
-          "value": "265611.329000000027"
+          "value": "266954.429999999993"
+        },
+        {
+          "date": "2026-04-01",
+          "value": "270710.052000000025"
         }
       ]
     },
@@ -9981,7 +9981,7 @@
       "desc": "Federal Debt: Total Public Debt",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GFDEBTN",
-      "fetched_at": "2026-12-04T00:00:00Z",
+      "fetched_at": "2026-12-08T00:00:00Z",
       "observation_count": 23,
       "latest_date": "2026-04-01",
       "observations": [
@@ -10083,7 +10083,7 @@
       "desc": "Federal government current expenditures: interest payments",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A091RC1Q027SBEA",
-      "fetched_at": "2026-12-04T00:00:00Z",
+      "fetched_at": "2026-12-08T00:00:00Z",
       "observation_count": 24,
       "latest_date": "2026-07-01",
       "observations": [
@@ -10189,18 +10189,10 @@
       "desc": "10-Year Treasury Constant Maturity Rate",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 1499,
-      "latest_date": "2026-12-03",
+      "fetched_at": "2026-12-08T00:00:00Z",
+      "observation_count": 1498,
+      "latest_date": "2026-12-04",
       "observations": [
-        {
-          "date": "2020-12-04",
-          "value": "0.97"
-        },
-        {
-          "date": "2020-12-07",
-          "value": "0.94"
-        },
         {
           "date": "2020-12-08",
           "value": "0.92"
@@ -16188,6 +16180,10 @@
         {
           "date": "2026-12-03",
           "value": "5.08"
+        },
+        {
+          "date": "2026-12-04",
+          "value": "5.01"
         }
       ]
     },
@@ -16195,18 +16191,10 @@
       "desc": "10-Year Treasury Inflation-Indexed Constant Maturity Rate",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
-      "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 1499,
-      "latest_date": "2026-12-03",
+      "fetched_at": "2026-12-08T00:00:00Z",
+      "observation_count": 1498,
+      "latest_date": "2026-12-04",
       "observations": [
-        {
-          "date": "2020-12-04",
-          "value": "-0.92"
-        },
-        {
-          "date": "2020-12-07",
-          "value": "-0.94"
-        },
         {
           "date": "2020-12-08",
           "value": "-0.97"
@@ -22194,6 +22182,10 @@
         {
           "date": "2026-12-03",
           "value": "2.95"
+        },
+        {
+          "date": "2026-12-04",
+          "value": "2.9"
         }
       ]
     },
@@ -22201,18 +22193,10 @@
       "desc": "10-Year Breakeven Inflation Rate",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE",
-      "fetched_at": "2026-12-04T00:00:00Z",
+      "fetched_at": "2026-12-08T00:00:00Z",
       "observation_count": 1499,
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-07",
       "observations": [
-        {
-          "date": "2020-12-04",
-          "value": "1.89"
-        },
-        {
-          "date": "2020-12-07",
-          "value": "1.88"
-        },
         {
           "date": "2020-12-08",
           "value": "1.89"
@@ -28200,6 +28184,14 @@
         {
           "date": "2026-12-03",
           "value": "2.13"
+        },
+        {
+          "date": "2026-12-04",
+          "value": "2.11"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "2.12"
         }
       ]
     },
@@ -28207,22 +28199,10 @@
       "desc": "ICE BofA US High Yield Index Option-Adjusted Spread",
       "source": "fred_graph_csv",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "fetched_at": "2026-12-04T00:00:00Z",
-      "observation_count": 786,
-      "latest_date": "2026-12-03",
+      "fetched_at": "2026-12-08T00:00:00Z",
+      "observation_count": 784,
+      "latest_date": "2026-12-04",
       "observations": [
-        {
-          "date": "2023-12-05",
-          "value": "3.8"
-        },
-        {
-          "date": "2023-12-06",
-          "value": "3.79"
-        },
-        {
-          "date": "2023-12-07",
-          "value": "3.77"
-        },
         {
           "date": "2023-12-08",
           "value": "3.75"
@@ -31354,6 +31334,10 @@
         {
           "date": "2026-12-03",
           "value": "3.48"
+        },
+        {
+          "date": "2026-12-04",
+          "value": "3.55"
         }
       ]
     }
