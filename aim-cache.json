@@ -186,10 +186,10 @@
       "direction": "below 200wMA = oversold (bullish for hard money); above = normal",
       "source": "coingecko bitcoin",
       "as_of": "2026-12-08",
-      "note": "BTC spot is $46,913 versus a 200-week MA of $62,243, a -24.6% deviation. Model-free long-term trend signal.",
+      "note": "BTC spot is $47,271 versus a 200-week MA of $62,243, a -24.1% deviation. Model-free long-term trend signal.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "-24.6%"
+      "value_label": "-24.1%"
     },
     {
       "name": "BTC Power Law Fair Value Gap",
@@ -199,10 +199,10 @@
       "direction": "higher means BTC is repricing above the time-based power-law anchor",
       "source": "coingecko bitcoin",
       "as_of": "2026-12-08",
-      "note": "BTC spot is $46,913 versus a power-law anchor of $158,399, a -70.4% gap. Gap has been below -40% for 38 consecutive days.",
+      "note": "BTC spot is $47,271 versus a power-law anchor of $158,399, a -70.2% gap. Gap has been below -40% for 38 consecutive days.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "-70.4%"
+      "value_label": "-70.2%"
     },
     {
       "name": "BTC/Gold Ratio",
@@ -212,10 +212,10 @@
       "direction": "higher means BTC is repricing versus the gold proxy",
       "source": "market_cache BTC/USD over PAXG/USD",
       "as_of": "2026-12-08",
-      "note": "BTC buys roughly 12.5 ounces of the PAXG gold proxy.",
+      "note": "BTC buys roughly 12.7 ounces of the PAXG gold proxy.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "12.5 oz"
+      "value_label": "12.7 oz"
     },
     {
       "name": "Gold Proxy Price",
@@ -225,10 +225,10 @@
       "direction": "higher means the gold shield is repricing in USD terms",
       "source": "pax-gold proxy",
       "as_of": "2026-12-08",
-      "note": "PAXG gold proxy is $3,757.",
+      "note": "PAXG gold proxy is $3,731.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "$3,757"
+      "value_label": "$3,731"
     },
     {
       "name": "U.S. M2 Liquidity Context",
@@ -263,11 +263,11 @@
       "weight": 0.22,
       "direction": "lower means less residual liquidity buffer",
       "source": "FRED RRPONTSYD",
-      "as_of": "2026-12-07",
-      "note": "Overnight reverse repo is $1B, a thin remaining buffer.",
+      "as_of": "2026-12-08",
+      "note": "Overnight reverse repo is $0B, a thin remaining buffer.",
       "freshness": "local_cache",
-      "age_days": 1,
-      "value_label": "$1B"
+      "age_days": 0,
+      "value_label": "$0B"
     },
     {
       "name": "Treasury General Account",
@@ -290,7 +290,7 @@
       "direction": "higher supports risk appetite; lower supports stress",
       "source": "FRED WALCL-RRPONTSYD-WTREGEN",
       "as_of": "2026-12-02",
-      "note": "Simple WALCL minus RRP minus TGA proxy is $5,774B; roughly 90d change is +0.1%.",
+      "note": "Simple WALCL minus RRP minus TGA proxy is $5,775B; roughly 90d change is +0.1%.",
       "freshness": "local_cache",
       "age_days": 6,
       "value_label": "+0.1%"
@@ -358,10 +358,10 @@
       "weight": 0.04,
       "direction": "higher yields tighten discount rates and debt-service conditions",
       "source": "FRED DGS10",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "note": "10Y Treasury yield is 5.01%.",
       "freshness": "local_cache",
-      "age_days": 4,
+      "age_days": 1,
       "value_label": "5.01%"
     },
     {
@@ -371,11 +371,11 @@
       "weight": 0.1,
       "direction": "higher real yields increase monetary and credit pressure",
       "source": "FRED DFII10",
-      "as_of": "2026-12-04",
-      "note": "10Y real yield is 2.90%.",
+      "as_of": "2026-12-07",
+      "note": "10Y real yield is 2.89%.",
       "freshness": "local_cache",
-      "age_days": 4,
-      "value_label": "2.90%"
+      "age_days": 1,
+      "value_label": "2.89%"
     },
     {
       "name": "10Y Breakeven Inflation",
@@ -384,11 +384,11 @@
       "weight": 0.04,
       "direction": "higher breakevens can signal inflation repricing pressure",
       "source": "FRED T10YIE",
-      "as_of": "2026-12-07",
-      "note": "10Y breakeven inflation is 2.12%.",
+      "as_of": "2026-12-08",
+      "note": "10Y breakeven inflation is 2.13%.",
       "freshness": "local_cache",
-      "age_days": 1,
-      "value_label": "2.12%"
+      "age_days": 0,
+      "value_label": "2.13%"
     },
     {
       "name": "High-Yield Option-Adjusted Spread",
@@ -397,11 +397,11 @@
       "weight": 0.12,
       "direction": "higher spreads mean credit stress is rising",
       "source": "FRED BAMLH0A0HYM2",
-      "as_of": "2026-12-04",
-      "note": "High-yield option-adjusted spread is 3.55 percentage points.",
+      "as_of": "2026-12-07",
+      "note": "High-yield option-adjusted spread is 3.63 percentage points.",
       "freshness": "local_cache",
-      "age_days": 4,
-      "value_label": "3.55%"
+      "age_days": 1,
+      "value_label": "3.63%"
     }
   ],
   "dashboard_signals": [
@@ -439,10 +439,10 @@
       "direction": "higher means BTC is repricing above the time-based power-law anchor",
       "source": "coingecko bitcoin",
       "as_of": "2026-12-08",
-      "note": "BTC spot is $46,913 versus a power-law anchor of $158,399, a -70.4% gap. Gap has been below -40% for 38 consecutive days.",
+      "note": "BTC spot is $47,271 versus a power-law anchor of $158,399, a -70.2% gap. Gap has been below -40% for 38 consecutive days.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "-70.4%"
+      "value_label": "-70.2%"
     },
     {
       "name": "BTC/Gold Ratio",
@@ -452,10 +452,10 @@
       "direction": "higher means BTC is repricing versus the gold proxy",
       "source": "market_cache BTC/USD over PAXG/USD",
       "as_of": "2026-12-08",
-      "note": "BTC buys roughly 12.5 ounces of the PAXG gold proxy.",
+      "note": "BTC buys roughly 12.7 ounces of the PAXG gold proxy.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "12.5 oz"
+      "value_label": "12.7 oz"
     },
     {
       "name": "World Credit Growth",
