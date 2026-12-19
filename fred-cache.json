@@ -1,23 +1,23 @@
 {
   "schema_version": "fred_cache.v0.1",
-  "generated": "2026-12-18T00:00:00Z",
-  "generated_at": "2026-12-18T00:00:00Z",
+  "generated": "2026-12-19T00:00:00Z",
+  "generated_at": "2026-12-19T00:00:00Z",
   "source": "fred_graph_csv",
   "metadata": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "series_requested": 12,
-    "series_fetched": 12,
-    "series_preserved": 0,
-    "series_with_errors": 0,
+    "series_fetched": 0,
+    "series_preserved": 12,
+    "series_with_errors": 12,
     "observation_count": 7804,
     "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
   },
   "series": {
     "WALCL": {
       "desc": "Fed Balance Sheet (Weekly, millions USD)",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 313,
       "latest_date": "2026-12-16",
       "observations": [
@@ -1273,13 +1273,14 @@
           "date": "2026-12-16",
           "value": "6749679"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "RRPONTSYD": {
       "desc": "Overnight Reverse Repo (Daily, billions USD)",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 1496,
       "latest_date": "2026-12-17",
       "observations": [
@@ -7267,13 +7268,14 @@
           "date": "2026-12-17",
           "value": "19.502"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "WTREGEN": {
       "desc": "Treasury General Account (Weekly, millions USD)",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 313,
       "latest_date": "2026-12-16",
       "observations": [
@@ -8529,13 +8531,14 @@
           "date": "2026-12-16",
           "value": "849676"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "WM2NS": {
       "desc": "M2 Money Stock (Weekly, billions USD)",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WM2NS",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 307,
       "latest_date": "2026-11-02",
       "observations": [
@@ -9767,13 +9770,14 @@
           "date": "2026-11-02",
           "value": "23489.099999999999"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WM2NS&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "QUSCAMUSDA": {
       "desc": "U.S. total credit to non-financial sector, adjusted for breaks",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=QUSCAMUSDA",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 23,
       "latest_date": "2026-04-01",
       "observations": [
@@ -9869,13 +9873,14 @@
           "date": "2026-04-01",
           "value": "79944.169999999998"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=QUSCAMUSDA&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "Q5ACAMUSDA": {
       "desc": "Total reporting countries total credit to non-financial sector, adjusted for breaks",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=Q5ACAMUSDA",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 23,
       "latest_date": "2026-04-01",
       "observations": [
@@ -9971,13 +9976,14 @@
           "date": "2026-04-01",
           "value": "270710.052000000025"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=Q5ACAMUSDA&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "GFDEBTN": {
       "desc": "Federal Debt: Total Public Debt",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GFDEBTN",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 24,
       "latest_date": "2026-07-01",
       "observations": [
@@ -10077,13 +10083,14 @@
           "date": "2026-07-01",
           "value": "40171825"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=GFDEBTN&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "A091RC1Q027SBEA": {
       "desc": "Federal government current expenditures: interest payments",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A091RC1Q027SBEA",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 24,
       "latest_date": "2026-07-01",
       "observations": [
@@ -10183,13 +10190,14 @@
           "date": "2026-07-01",
           "value": "1328.827"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=A091RC1Q027SBEA&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "DGS10": {
       "desc": "10-Year Treasury Constant Maturity Rate",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 1498,
       "latest_date": "2026-12-16",
       "observations": [
@@ -16185,13 +16193,14 @@
           "date": "2026-12-16",
           "value": "4.9"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "DFII10": {
       "desc": "10-Year Treasury Inflation-Indexed Constant Maturity Rate",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 1498,
       "latest_date": "2026-12-16",
       "observations": [
@@ -22187,13 +22196,14 @@
           "date": "2026-12-16",
           "value": "2.81"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "T10YIE": {
       "desc": "10-Year Breakeven Inflation Rate",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 1499,
       "latest_date": "2026-12-17",
       "observations": [
@@ -28193,13 +28203,14 @@
           "date": "2026-12-17",
           "value": "2.13"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     },
     "BAMLH0A0HYM2": {
       "desc": "ICE BofA US High Yield Index Option-Adjusted Spread",
-      "source": "fred_graph_csv",
+      "source": "existing_cache_after_refresh_error",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "fetched_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T00:00:00Z",
       "observation_count": 786,
       "latest_date": "2026-12-17",
       "observations": [
@@ -31347,8 +31358,58 @@
           "date": "2026-12-17",
           "value": "3.71"
         }
-      ]
+      ],
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "series": "WALCL",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "RRPONTSYD",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "WTREGEN",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "WM2NS",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WM2NS&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "QUSCAMUSDA",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=QUSCAMUSDA&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "Q5ACAMUSDA",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=Q5ACAMUSDA&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "GFDEBTN",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=GFDEBTN&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "A091RC1Q027SBEA",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=A091RC1Q027SBEA&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "DGS10",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "DFII10",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "T10YIE",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    },
+    {
+      "series": "BAMLH0A0HYM2",
+      "error": "refresh failed: curl failed: Command '['curl', '-fsSL', '--connect-timeout', '8', '--max-time', '20', '--retry', '1', '--retry-delay', '1', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2020-12-19&coed=2026-12-19']' returned non-zero exit status 22.; urllib fallback failed: The read operation timed out"
+    }
+  ]
 }

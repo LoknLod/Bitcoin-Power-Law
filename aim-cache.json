@@ -3,11 +3,11 @@
   "scoring_version": "aim_macro_scoring.v0.4",
   "aim_schema_version": "aim_macro_cache.v0.1",
   "aim_scoring_version": "aim_macro_scoring.v0.4",
-  "generated_at": "2026-12-18T00:00:00Z",
+  "generated_at": "2026-12-19T00:00:00Z",
   "source": "local_fred_and_market_cache",
   "freshness": "stale",
   "freshness_detail": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "aim_cache": "stale",
     "monetary_regime": "stale",
     "market_inputs": "local_cache",
@@ -27,8 +27,8 @@
             "weight": 0.28,
             "as_of": "2026-04-01",
             "impact": "weighted_score_input",
-            "age_days": 261,
-            "note": "FRED observation is 261 days old as of 2026-12-18; treat this score as directional only until the series refreshes."
+            "age_days": 262,
+            "note": "FRED observation is 262 days old as of 2026-12-19; treat this score as directional only until the series refreshes."
           },
           {
             "name": "Federal Debt Growth",
@@ -37,8 +37,8 @@
             "weight": 0.12,
             "as_of": "2026-07-01",
             "impact": "weighted_score_input",
-            "age_days": 170,
-            "note": "FRED observation is 170 days old as of 2026-12-18; treat this score as directional only until the series refreshes."
+            "age_days": 171,
+            "note": "FRED observation is 171 days old as of 2026-12-19; treat this score as directional only until the series refreshes."
           },
           {
             "name": "Federal Interest Payments Growth",
@@ -47,8 +47,8 @@
             "weight": 0.12,
             "as_of": "2026-07-01",
             "impact": "weighted_score_input",
-            "age_days": 170,
-            "note": "FRED observation is 170 days old as of 2026-12-18; treat this score as directional only until the series refreshes."
+            "age_days": 171,
+            "note": "FRED observation is 171 days old as of 2026-12-19; treat this score as directional only until the series refreshes."
           },
           {
             "name": "U.S. Credit Growth",
@@ -57,8 +57,8 @@
             "weight": 0.08,
             "as_of": "2026-04-01",
             "impact": "weighted_score_input",
-            "age_days": 261,
-            "note": "FRED observation is 261 days old as of 2026-12-18; treat this score as directional only until the series refreshes."
+            "age_days": 262,
+            "note": "FRED observation is 262 days old as of 2026-12-19; treat this score as directional only until the series refreshes."
           },
           {
             "name": "U.S. M2 Liquidity Context",
@@ -67,7 +67,7 @@
             "weight": 0.03,
             "as_of": "2026-11-02",
             "impact": "weighted_score_input",
-            "age_days": 46
+            "age_days": 47
           }
         ]
       },
@@ -97,12 +97,12 @@
     "monetary_reset": {
       "score": 64,
       "confidence": "low",
-      "interpretation": "One or more weighted FRED macro/credit inputs are older than 90 days as of 2026-12-18 (World Credit Growth, U.S. Credit Growth, Federal Debt Growth, Federal Interest Payments Growth; oldest 261 days); score is directional only."
+      "interpretation": "One or more weighted FRED macro/credit inputs are older than 90 days as of 2026-12-19 (World Credit Growth, U.S. Credit Growth, Federal Debt Growth, Federal Interest Payments Growth; oldest 262 days); score is directional only."
     },
     "energy_bottleneck": {
-      "score": 57,
-      "confidence": "medium",
-      "interpretation": "EIA retail electricity data: commercial electricity price +2.5% YoY; commercial electricity sales +9.5% YoY; industrial electricity price +7.0% YoY. First-pass proxy for AI/data-center energy bottleneck pressure."
+      "score": 60,
+      "confidence": "low",
+      "interpretation": "Starter qualitative score: AI and Bitcoin both expose power and grid constraints."
     },
     "hard_money_repricing": {
       "score": 62,
@@ -158,7 +158,7 @@
       "as_of": "2026-10-31",
       "note": "Revenue growth, margins, free cash flow margin, R&D intensity, and optional SEC filing-language monetization evidence. Leaders: AVGO, NVDA, AMD.",
       "freshness": "local_cache",
-      "age_days": 48,
+      "age_days": 49,
       "value_label": "score 69/100"
     },
     {
@@ -171,21 +171,20 @@
       "as_of": "2026-10-31",
       "note": "Capex growth, capex/revenue, debt growth, depreciation growth, free-cash-flow pressure, and optional SEC filing-language risk evidence. Leaders: AMZN, GOOGL, META.",
       "freshness": "local_cache",
-      "age_days": 48,
+      "age_days": 49,
       "value_label": "score 57/100"
     },
     {
-      "name": "Energy Bottleneck Score",
+      "name": "Energy Bottleneck Starter",
       "regime": "energy_bottleneck",
-      "score": 57,
+      "score": 60,
       "weight": 0.3,
-      "direction": "higher means power-cost/load pressure is rising",
-      "source": "eia_energy_cache",
-      "as_of": "2026-09-01",
-      "note": "EIA retail electricity data: commercial electricity price +2.5% YoY; commercial electricity sales +9.5% YoY; industrial electricity price +7.0% YoY. First-pass proxy for AI/data-center energy bottleneck pressure.",
-      "freshness": "local_cache",
-      "age_days": 108,
-      "value_label": "commercial electricity price +2.5% YoY; commercial electricity sales +9.5% YoY; industrial electricity price +7.0% YoY"
+      "direction": "higher means power constraints matter more",
+      "source": "starter_static_assumption",
+      "as_of": "2026-12-19",
+      "note": "Qualitative starter: AI data centers and Bitcoin mining both expose power constraints.",
+      "freshness": "starter",
+      "placeholder": true
     },
     {
       "name": "BTC 200-Week Moving Average",
@@ -194,11 +193,11 @@
       "weight": 0.35,
       "direction": "below 200wMA = oversold (bullish for hard money); above = normal",
       "source": "coingecko bitcoin",
-      "as_of": "2026-12-18",
-      "note": "BTC spot is $45,688 versus a 200-week MA of $62,243, a -26.6% deviation. Model-free long-term trend signal.",
+      "as_of": "2026-12-19",
+      "note": "BTC spot is $45,760 versus a 200-week MA of $62,243, a -26.5% deviation. Model-free long-term trend signal.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "-26.6%"
+      "value_label": "-26.5%"
     },
     {
       "name": "BTC Power Law Fair Value Gap",
@@ -207,8 +206,8 @@
       "weight": 0.25,
       "direction": "higher means BTC is repricing above the time-based power-law anchor",
       "source": "coingecko bitcoin",
-      "as_of": "2026-12-18",
-      "note": "BTC spot is $45,688 versus a power-law anchor of $159,812, a -71.4% gap. Gap has been below -40% for 38 consecutive days.",
+      "as_of": "2026-12-19",
+      "note": "BTC spot is $45,760 versus a power-law anchor of $159,954, a -71.4% gap. Gap has been below -40% for 38 consecutive days.",
       "freshness": "local_cache",
       "age_days": 0,
       "value_label": "-71.4%"
@@ -220,7 +219,7 @@
       "weight": 0.25,
       "direction": "higher means BTC is repricing versus the gold proxy",
       "source": "market_cache BTC/USD over PAXG/USD",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-19",
       "note": "BTC buys roughly 12.6 ounces of the PAXG gold proxy.",
       "freshness": "local_cache",
       "age_days": 0,
@@ -233,11 +232,11 @@
       "weight": 0.15,
       "direction": "higher means the gold shield is repricing in USD terms",
       "source": "pax-gold proxy",
-      "as_of": "2026-12-18",
-      "note": "PAXG gold proxy is $3,638.",
+      "as_of": "2026-12-19",
+      "note": "PAXG gold proxy is $3,630.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "$3,638"
+      "value_label": "$3,630"
     },
     {
       "name": "U.S. M2 Liquidity Context",
@@ -249,7 +248,7 @@
       "as_of": "2026-11-02",
       "note": "US M2 is +6.5% YoY at $23,489B; useful context, but world credit is the monetary reset anchor.",
       "freshness": "stale",
-      "age_days": 46,
+      "age_days": 47,
       "value_label": "+6.5%"
     },
     {
@@ -262,7 +261,7 @@
       "as_of": "2026-12-16",
       "note": "Fed assets are +3.2% YoY at $6,750B.",
       "freshness": "local_cache",
-      "age_days": 2,
+      "age_days": 3,
       "value_label": "+3.2%"
     },
     {
@@ -275,7 +274,7 @@
       "as_of": "2026-12-17",
       "note": "Overnight reverse repo is $20B, a thin remaining buffer.",
       "freshness": "local_cache",
-      "age_days": 1,
+      "age_days": 2,
       "value_label": "$20B"
     },
     {
@@ -288,7 +287,7 @@
       "as_of": "2026-12-16",
       "note": "TGA is $850B, which keeps liquidity conditions tighter.",
       "freshness": "local_cache",
-      "age_days": 2,
+      "age_days": 3,
       "value_label": "$850B"
     },
     {
@@ -301,7 +300,7 @@
       "as_of": "2026-12-16",
       "note": "Simple WALCL minus RRP minus TGA proxy is $5,881B; roughly 90d change is +0.2%.",
       "freshness": "local_cache",
-      "age_days": 2,
+      "age_days": 3,
       "value_label": "+0.2%"
     },
     {
@@ -314,9 +313,9 @@
       "as_of": "2026-04-01",
       "note": "Total reporting countries credit to the non-financial sector is +6.2% 3Y annualized at 270,710.1; this is the core monetary reset signal, with U.S. M2 demoted to context.",
       "freshness": "local_cache",
-      "age_days": 261,
+      "age_days": 262,
       "value_label": "+6.2% 3Y annualized",
-      "staleness_warning": "FRED observation is 261 days old as of 2026-12-18; treat this score as directional only until the series refreshes."
+      "staleness_warning": "FRED observation is 262 days old as of 2026-12-19; treat this score as directional only until the series refreshes."
     },
     {
       "name": "U.S. Credit Growth",
@@ -328,9 +327,9 @@
       "as_of": "2026-04-01",
       "note": "U.S. total credit to the non-financial sector is +6.4% YoY at 79,944.2.",
       "freshness": "local_cache",
-      "age_days": 261,
+      "age_days": 262,
       "value_label": "+6.4% YoY",
-      "staleness_warning": "FRED observation is 261 days old as of 2026-12-18; treat this score as directional only until the series refreshes."
+      "staleness_warning": "FRED observation is 262 days old as of 2026-12-19; treat this score as directional only until the series refreshes."
     },
     {
       "name": "Federal Debt Growth",
@@ -342,9 +341,9 @@
       "as_of": "2026-07-01",
       "note": "Federal debt is +6.7% YoY at 40,171,825.0.",
       "freshness": "local_cache",
-      "age_days": 170,
+      "age_days": 171,
       "value_label": "+6.7% YoY",
-      "staleness_warning": "FRED observation is 170 days old as of 2026-12-18; treat this score as directional only until the series refreshes."
+      "staleness_warning": "FRED observation is 171 days old as of 2026-12-19; treat this score as directional only until the series refreshes."
     },
     {
       "name": "Federal Interest Payments Growth",
@@ -356,9 +355,9 @@
       "as_of": "2026-07-01",
       "note": "Federal government interest payments is +7.3% YoY at 1,328.8.",
       "freshness": "local_cache",
-      "age_days": 170,
+      "age_days": 171,
       "value_label": "+7.3% YoY",
-      "staleness_warning": "FRED observation is 170 days old as of 2026-12-18; treat this score as directional only until the series refreshes."
+      "staleness_warning": "FRED observation is 171 days old as of 2026-12-19; treat this score as directional only until the series refreshes."
     },
     {
       "name": "10Y Treasury Yield",
@@ -370,7 +369,7 @@
       "as_of": "2026-12-16",
       "note": "10Y Treasury yield is 4.90%.",
       "freshness": "local_cache",
-      "age_days": 2,
+      "age_days": 3,
       "value_label": "4.90%"
     },
     {
@@ -383,7 +382,7 @@
       "as_of": "2026-12-16",
       "note": "10Y real yield is 2.81%.",
       "freshness": "local_cache",
-      "age_days": 2,
+      "age_days": 3,
       "value_label": "2.81%"
     },
     {
@@ -396,7 +395,7 @@
       "as_of": "2026-12-17",
       "note": "10Y breakeven inflation is 2.13%.",
       "freshness": "local_cache",
-      "age_days": 1,
+      "age_days": 2,
       "value_label": "2.13%"
     },
     {
@@ -409,7 +408,7 @@
       "as_of": "2026-12-17",
       "note": "High-yield option-adjusted spread is 3.71 percentage points.",
       "freshness": "local_cache",
-      "age_days": 1,
+      "age_days": 2,
       "value_label": "3.71%"
     }
   ],
@@ -424,7 +423,7 @@
       "as_of": "2026-10-31",
       "note": "Revenue growth, margins, free cash flow margin, R&D intensity, and optional SEC filing-language monetization evidence. Leaders: AVGO, NVDA, AMD.",
       "freshness": "local_cache",
-      "age_days": 48,
+      "age_days": 49,
       "value_label": "score 69/100"
     },
     {
@@ -437,7 +436,7 @@
       "as_of": "2026-10-31",
       "note": "Capex growth, capex/revenue, debt growth, depreciation growth, free-cash-flow pressure, and optional SEC filing-language risk evidence. Leaders: AMZN, GOOGL, META.",
       "freshness": "local_cache",
-      "age_days": 48,
+      "age_days": 49,
       "value_label": "score 57/100"
     },
     {
@@ -447,8 +446,8 @@
       "weight": 0.25,
       "direction": "higher means BTC is repricing above the time-based power-law anchor",
       "source": "coingecko bitcoin",
-      "as_of": "2026-12-18",
-      "note": "BTC spot is $45,688 versus a power-law anchor of $159,812, a -71.4% gap. Gap has been below -40% for 38 consecutive days.",
+      "as_of": "2026-12-19",
+      "note": "BTC spot is $45,760 versus a power-law anchor of $159,954, a -71.4% gap. Gap has been below -40% for 38 consecutive days.",
       "freshness": "local_cache",
       "age_days": 0,
       "value_label": "-71.4%"
@@ -460,7 +459,7 @@
       "weight": 0.25,
       "direction": "higher means BTC is repricing versus the gold proxy",
       "source": "market_cache BTC/USD over PAXG/USD",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-19",
       "note": "BTC buys roughly 12.6 ounces of the PAXG gold proxy.",
       "freshness": "local_cache",
       "age_days": 0,
@@ -476,9 +475,9 @@
       "as_of": "2026-04-01",
       "note": "Total reporting countries credit to the non-financial sector is +6.2% 3Y annualized at 270,710.1; this is the core monetary reset signal, with U.S. M2 demoted to context.",
       "freshness": "local_cache",
-      "age_days": 261,
+      "age_days": 262,
       "value_label": "+6.2% 3Y annualized",
-      "staleness_warning": "FRED observation is 261 days old as of 2026-12-18; treat this score as directional only until the series refreshes."
+      "staleness_warning": "FRED observation is 262 days old as of 2026-12-19; treat this score as directional only until the series refreshes."
     }
   ],
   "debate_question": "Is AI producing real productivity faster than credit/fiscal stress is degrading money?"
