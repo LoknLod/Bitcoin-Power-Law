@@ -1,26 +1,26 @@
 {
   "schema_version": "market_cache.v0.1",
-  "generated_at": "2026-12-22T00:00:00Z",
+  "generated_at": "2026-12-23T00:00:00Z",
   "source": "coingecko_simple_price",
   "assets": {
     "btc_usd": {
-      "price": 45275.0,
+      "price": 47365.0,
       "source": "coingecko bitcoin",
       "label": "BTC/USD spot",
       "provider": "coingecko",
-      "as_of": "2026-12-22T19:52:32Z"
+      "as_of": "2026-12-23T01:14:18Z"
     },
     "gold_usd": {
-      "price": 3575.23,
+      "price": 3579.7,
       "source": "pax-gold proxy",
       "label": "pax-gold proxy",
       "provider": "coingecko",
-      "as_of": "2026-12-22T19:52:22Z"
+      "as_of": "2026-12-23T01:14:21Z"
     }
   },
   "errors": [],
   "metadata": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "updated_assets": 2,
     "preserved_assets": 0,
     "error_count": 0
