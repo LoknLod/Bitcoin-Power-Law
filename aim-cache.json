@@ -76,9 +76,9 @@
   },
   "scores": {
     "ai_productivity": {
-      "score": 67,
+      "score": 69,
       "confidence": "medium",
-      "interpretation": "Revenue growth, margins, free cash flow margin, R&D intensity, and optional SEC filing-language monetization evidence. Leaders: AVGO, NVDA, MSFT."
+      "interpretation": "Revenue growth, margins, free cash flow margin, R&D intensity, and optional SEC filing-language monetization evidence. Leaders: AVGO, NVDA, AMD."
     },
     "ai_bubble_risk": {
       "score": 57,
@@ -142,15 +142,15 @@
     {
       "name": "AI Productivity Score",
       "regime": "ai_productivity",
-      "score": 67,
+      "score": 69,
       "weight": 0.35,
       "direction": "higher_is_better",
       "source": "alpha_vantage_cache+sec_edgar_cache",
       "as_of": "2026-10-31",
-      "note": "Revenue growth, margins, free cash flow margin, R&D intensity, and optional SEC filing-language monetization evidence. Leaders: AVGO, NVDA, MSFT.",
+      "note": "Revenue growth, margins, free cash flow margin, R&D intensity, and optional SEC filing-language monetization evidence. Leaders: AVGO, NVDA, AMD.",
       "freshness": "local_cache",
       "age_days": 55,
-      "value_label": "score 67/100"
+      "value_label": "score 69/100"
     },
     {
       "name": "AI Capex Bubble Risk",
@@ -185,10 +185,10 @@
       "direction": "below 200wMA = oversold (bullish for hard money); above = normal",
       "source": "coingecko bitcoin",
       "as_of": "2026-12-25",
-      "note": "BTC spot is $49,424 versus a 200-week MA of $62,243, a -20.6% deviation. Model-free long-term trend signal.",
+      "note": "BTC spot is $49,366 versus a 200-week MA of $62,243, a -20.7% deviation. Model-free long-term trend signal.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "-20.6%"
+      "value_label": "-20.7%"
     },
     {
       "name": "BTC Power Law Fair Value Gap",
@@ -198,7 +198,7 @@
       "direction": "higher means BTC is repricing above the time-based power-law anchor",
       "source": "coingecko bitcoin",
       "as_of": "2026-12-25",
-      "note": "BTC spot is $49,424 versus a power-law anchor of $160,807, a -69.3% gap. Gap has been below -40% for 38 consecutive days.",
+      "note": "BTC spot is $49,366 versus a power-law anchor of $160,807, a -69.3% gap. Gap has been below -40% for 38 consecutive days.",
       "freshness": "local_cache",
       "age_days": 0,
       "value_label": "-69.3%"
@@ -224,10 +224,10 @@
       "direction": "higher means the gold shield is repricing in USD terms",
       "source": "pax-gold proxy",
       "as_of": "2026-12-25",
-      "note": "PAXG gold proxy is $3,610.",
+      "note": "PAXG gold proxy is $3,615.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "$3,610"
+      "value_label": "$3,615"
     },
     {
       "name": "U.S. M2 Liquidity Context",
@@ -407,15 +407,15 @@
     {
       "name": "AI Productivity Score",
       "regime": "ai_productivity",
-      "score": 67,
+      "score": 69,
       "weight": 0.35,
       "direction": "higher_is_better",
       "source": "alpha_vantage_cache+sec_edgar_cache",
       "as_of": "2026-10-31",
-      "note": "Revenue growth, margins, free cash flow margin, R&D intensity, and optional SEC filing-language monetization evidence. Leaders: AVGO, NVDA, MSFT.",
+      "note": "Revenue growth, margins, free cash flow margin, R&D intensity, and optional SEC filing-language monetization evidence. Leaders: AVGO, NVDA, AMD.",
       "freshness": "local_cache",
       "age_days": 55,
-      "value_label": "score 67/100"
+      "value_label": "score 69/100"
     },
     {
       "name": "AI Capex Bubble Risk",
@@ -438,7 +438,7 @@
       "direction": "higher means BTC is repricing above the time-based power-law anchor",
       "source": "coingecko bitcoin",
       "as_of": "2026-12-25",
-      "note": "BTC spot is $49,424 versus a power-law anchor of $160,807, a -69.3% gap. Gap has been below -40% for 38 consecutive days.",
+      "note": "BTC spot is $49,366 versus a power-law anchor of $160,807, a -69.3% gap. Gap has been below -40% for 38 consecutive days.",
       "freshness": "local_cache",
       "age_days": 0,
       "value_label": "-69.3%"
