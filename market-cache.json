@@ -4,18 +4,18 @@
   "source": "coingecko_simple_price",
   "assets": {
     "btc_usd": {
-      "price": 49171.0,
+      "price": 48883.0,
       "source": "coingecko bitcoin",
       "label": "BTC/USD spot",
       "provider": "coingecko",
-      "as_of": "2027-01-01T01:51:40Z"
+      "as_of": "2027-01-01T20:47:53Z"
     },
     "gold_usd": {
-      "price": 3553.37,
+      "price": 3552.37,
       "source": "pax-gold proxy",
       "label": "pax-gold proxy",
       "provider": "coingecko",
-      "as_of": "2027-01-01T01:51:27Z"
+      "as_of": "2027-01-01T20:47:44Z"
     }
   },
   "errors": [],

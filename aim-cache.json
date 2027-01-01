@@ -185,10 +185,10 @@
       "direction": "below 200wMA = oversold (bullish for hard money); above = normal",
       "source": "coingecko bitcoin",
       "as_of": "2027-01-01",
-      "note": "BTC spot is $49,171 versus a 200-week MA of $62,243, a -21.0% deviation. Model-free long-term trend signal.",
+      "note": "BTC spot is $48,883 versus a 200-week MA of $62,243, a -21.5% deviation. Model-free long-term trend signal.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "-21.0%"
+      "value_label": "-21.5%"
     },
     {
       "name": "BTC Power Law Fair Value Gap",
@@ -198,10 +198,10 @@
       "direction": "higher means BTC is repricing above the time-based power-law anchor",
       "source": "coingecko bitcoin",
       "as_of": "2027-01-01",
-      "note": "BTC spot is $49,171 versus a power-law anchor of $161,808, a -69.6% gap. Gap has been below -40% for 38 consecutive days.",
+      "note": "BTC spot is $48,883 versus a power-law anchor of $161,808, a -69.8% gap. Gap has been below -40% for 38 consecutive days.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "-69.6%"
+      "value_label": "-69.8%"
     },
     {
       "name": "BTC/Gold Ratio",
@@ -224,10 +224,10 @@
       "direction": "higher means the gold shield is repricing in USD terms",
       "source": "pax-gold proxy",
       "as_of": "2027-01-01",
-      "note": "PAXG gold proxy is $3,553.",
+      "note": "PAXG gold proxy is $3,552.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "$3,553"
+      "value_label": "$3,552"
     },
     {
       "name": "U.S. M2 Liquidity Context",
@@ -438,10 +438,10 @@
       "direction": "higher means BTC is repricing above the time-based power-law anchor",
       "source": "coingecko bitcoin",
       "as_of": "2027-01-01",
-      "note": "BTC spot is $49,171 versus a power-law anchor of $161,808, a -69.6% gap. Gap has been below -40% for 38 consecutive days.",
+      "note": "BTC spot is $48,883 versus a power-law anchor of $161,808, a -69.8% gap. Gap has been below -40% for 38 consecutive days.",
       "freshness": "local_cache",
       "age_days": 0,
-      "value_label": "-69.6%"
+      "value_label": "-69.8%"
     },
     {
       "name": "BTC/Gold Ratio",
